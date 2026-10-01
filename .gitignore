@@ -48,4 +48,5 @@ yarn-error.log*
 
 #Weights 
 *.pt
-*MODEL_COMPARISON
+*MODEL_COMPARISON/
+
