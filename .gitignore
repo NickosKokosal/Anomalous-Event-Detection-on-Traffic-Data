@@ -50,3 +50,4 @@ yarn-error.log*
 *.pt
 *MODEL_COMPARISON/
 
+14_DAYS_VERSION/
